@@ -1,0 +1,10 @@
+
+{
+  "name": "resQ AI",
+  "description": "An advanced emergency risk assessment platform that leverages the Gemini 3 Pro model to provide high-precision triage, reasoning, and risk scoring for emergency situations.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation",
+    "camera"
+  ]
+}
